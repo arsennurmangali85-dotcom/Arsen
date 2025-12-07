@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toyota Camry 55 және басқа модельдер</title>
+
+  <style>
+    body {
+      background-color: #f0f0f0;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      color: #333;
+      overflow-x: hidden;
+      transition: 0.4s;
+    }
+
+    /* ======= АНИМАЦИЯ KEYFRAMES ======= */
+    @keyframes fadeSlideUp {
+      from {opacity: 0; transform: translateY(40px);}
+      to   {opacity: 1; transform: translateY(0);}
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to   {opacity: 1;}
+    }
+
+    @keyframes popIn {
+      0%   {transform: scale(0.8); opacity: 0;}
+      100% {transform: scale(1); opacity: 1;}
+    }
+
+    header, footer {
+      background-color: #cc0000;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+      animation: fadeIn 1.4s ease;
+    }
+
+    section {
+      background-color: #fff;
+      margin: 20px;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      opacity: 0;
+      transform: translateY(40px);
+      transition: 0.9s ease;
+    }
+    section.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    
+    img, video, iframe:not(.map) {
+      transition: 0.4s ease;
+    }
+    img:hover,
+    video:hover,
+    iframe:not(.map):hover {
+      filter: brightness(0.85) blur(1px);
+      transform: scale(1.03);
+    }
+
+    iframe {
+      border: none;
+      border-radius: 10px;
+      display: block;
+      margin: 0 auto;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+
+    img {
+      display: block;
+      margin: 10px auto;
+      border-radius: 8px;
+      box-shadow: 0 0 5px rgba(0,0,0,0.3);
+      animation: popIn 0.7s ease;
+      cursor: zoom-in;
+    }
+
+    video, audio {
+      display: block;
+      margin: 20px auto;
+    }
+
+    ul {
+      width: fit-content;
+      margin: 0 auto;
+      text-align: left;
+    }
+
+    
+    #topBtn {
+      display: none;
+      position: fixed;
+      bottom: 20px;
+      right: 30px;
+      background-color: #cc0000;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      padding: 10px 16px;
+      cursor: pointer;
+      font-size: 18px;
+      box-shadow: 0 3px 6px rgba(0,0,0,0.3);
+    }
+
+    /* dark mode */
+    body.dark {
+      background: #181818;
+      color: #eee;
+    }
+    body.dark section {
+      background: #222;
+      color: #ddd;
+    }
+    body.dark header,
+    body.dark footer {
+      background: #900;
+    }
+  </style>
+
+</head>
+<body>
+
+<header>
+  <h1>Toyota Camry 55 және басқа модельдер</h1>
+  <p>Toyota — сенімділік пен сапаның символы</p>
+</header>
+
+<section>
+  <h2>Модельдер туралы ақпарат фрейм арқылы</h2>
+
+  <iframe src="https://en.wikipedia.org/wiki/Toyota"
+          width="100%" height="400"
+          title="Toyota Wikipedia беті"></iframe>
+</section>
+
+<section id="camry">
+  <h2>Toyota Camry 55</h2>
+
+  <img src="https://hdpic.club/uploads/posts/2021-12/1640765093_3-hdpic-club-p-toiota-kamri-75-kuzov-3.jpg" width="500">
+
+  <p><b>Қысқаша сипаттама:</b> Toyota Camry 55 — бизнес-класс сегментіндегі танымал седан.</p>
+
+  <ul>
+    <li>Қозғалтқыш: 2.5 L, 207 а.к.</li>
+    <li>Қорабы: 8 сатылы автомат</li>
+    <li>Жанармай шығыны: 7.5 л / 100 км</li>
+    <li>0–100 км/сағ дейін: 8.3 сек</li>
+  </ul>
+</section>
+
+<section id="media">
+  <h2>Мультимедиа</h2>
+
+  <video width="500" controls>
+    <source src="https://media.toyota.co.uk/wp-content/uploads/2021/02/TOYOTA-CAMRY-2021.mp4" type="video/mp4">
+  </video>
+
+  <audio controls>
+    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+  </audio>
+</section>
+
+<section id="contact">
+  <h2>Байланыс және карта</h2>
+
+  <p>Компания: <b>Toyota Motor Corporation</b></p>
+  <p>Штаб-пәтері: Тойота қаласы, Айти префектурасы, Жапония</p>
+  <p>Электрондық пошта: info@toyota.com</p>
+  <p>Ресми сайт: <a href="https://www.toyota.com" target="_blank">www.toyota.com</a></p>
+
+  <h3>Карта:</h3>
+
+  <iframe class="map"
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13167.74644882489!2d137.1391824!3d35.0805619!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6003a92e2f9e54f1%3A0x5f6e5e2f5c50f5b2!2sToyota%2C%20Aichi%2C%20Japan!5e0!3m2!1sen!2sjp!4v1700000000000!5m2!1sen!2sjp"
+    width="100%" height="400"></iframe>
+</section>
+
+
+
+<!-- ====================  ЖАҢА БӨЛІМДЕР  ==================== -->
+
+<section id="toyota-info">
+  <h2>Toyota туралы қысқаша ақпарат</h2>
+  <p>
+    Toyota Motor Corporation — әлемдегі ең ірі автоөндірушілердің бірі. 
+    1937 жылы Киичиро Тоёда құрған. Инновацияларымен, сенімділігімен және 
+    гибридтік технологиялардың көшбасшысы ретінде танымал.
+  </p>
+
+  <ul>
+    <li>Құрылған жылы: 1937</li>
+    <li>Бас кеңсе: Тойота қаласы, Айти, Жапония</li>
+    <li>Жыл сайынғы өндіріс: 10 млн+ авто</li>
+    <li>Танымал модельдер: Camry, Corolla, RAV4, Land Cruiser</li>
+  </ul>
+</section>
+
+<section id="modelSelectBox">
+  <h2>Toyota модельдерін таңдау</h2>
+
+  <select id="modelSelect" style="padding:10px; font-size:16px;">
+    <option value="">— Модель таңдаңыз —</option>
+    <option value="camry">Toyota Camry</option>
+    <option value="corolla">Toyota Corolla</option>
+    <option value="rav4">Toyota RAV4</option>
+    <option value="lc300">Land Cruiser 300</option>
+  </select>
+
+  <p id="modelText" style="font-size:18px; margin-top:15px;">
+    Модель туралы ақпарат осы жерде шығады.
+  </p>
+</section>
+
+<section id="factBox">
+  <h2>Toyota туралы қызықты факт</h2>
+
+  <p id="factText" style="font-size:20px; font-weight:bold;">
+    Түймені бассаңыз — жаңа факт шығады 👇
+  </p>
+
+  <button id="factBtn" style="
+    padding:10px 18px;
+    font-size:18px;
+    background:#cc0000;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;">
+    Факт шығару 🔄
+  </button>
+</section>
+
+<!-- ====================  ЖАҢА БӨЛІМДЕР АЯҚТАЛДЫ ==================== -->
+
+<footer>
+  © 2025 Toyota ақпараттық беті | Дайындаған: Нурмангали Арсен
+</footer>
+
+<button id="topBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+//  ЖОҒАРЫҒА ОРАЛУ ТҮЙМЕСІ 
+window.onscroll = function () {
+  const btn = document.getElementById("topBtn");
+  if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300)
+    btn.style.display = "block";
+  else
+    btn.style.display = "none";
+};
+
+//  SCROLL КЕЗІНДЕ ПАЙДА БОЛУ АНИМАЦИЯСЫ 
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("show");
+    }
+  });
+});
+document.querySelectorAll("section").forEach(sec => observer.observe(sec));
+
+//  DARK MODE ТҮЙМЕСІ 
+const darkBtn = document.createElement("button");
+darkBtn.innerText = "🌙 Dark Mode";
+darkBtn.style.position = "fixed";
+darkBtn.style.left = "20px";
+darkBtn.style.bottom = "20px";
+darkBtn.style.padding = "10px 16px";
+darkBtn.style.borderRadius = "8px";
+darkBtn.style.border = "none";
+darkBtn.style.cursor = "pointer";
+darkBtn.style.background = "#333";
+darkBtn.style.color = "white";
+darkBtn.style.fontSize = "16px";
+darkBtn.style.boxShadow = "0 3px 6px rgba(0,0,0,0.3)";
+document.body.appendChild(darkBtn);
+
+darkBtn.onclick = () => {
+  document.body.classList.toggle("dark");
+};
+
+//  ФОТО ҮЛКЕЙТУ 
+const modal = document.createElement("div");
+modal.style.position = "fixed";
+modal.style.top = 0;
+modal.style.left = 0;
+modal.style.width = "100%";
+modal.style.height = "100%";
+modal.style.background = "rgba(0,0,0,0.8)";
+modal.style.display = "none";
+modal.style.alignItems = "center";
+modal.style.justifyContent = "center";
+modal.style.cursor = "zoom-out";
+
+const modalImg = document.createElement("img");
+modalImg.style.maxWidth = "90%";
+modalImg.style.borderRadius = "10px";
+modal.appendChild(modalImg);
+document.body.appendChild(modal);
+
+modal.onclick = () => (modal.style.display = "flex");
+
+document.querySelectorAll("img").forEach(img => {
+  img.addEventListener("click", () => {
+    modalImg.src = img.src;
+    modal.style.display = "flex";
+  });
+});
+
+
+// ==================== ЖАҢА ҚОСЫЛҒАН JAVASCRIPT ====================
+
+// --- Toyota модельдері туралы динамикалық ақпарат ---
+const modelInfo = {
+  camry: "Camry — жайлы бизнес-класс седаны. Сенімді, қуатты және өте тыныш.",
+  corolla: "Corolla — тарихтағы ең көп сатылған авто. Үнемді және ұзақ қызмет етеді.",
+  rav4: "RAV4 — жан-жақты кроссовер, қалада да, жолсыз жерде де қолайлы.",
+  lc300: "Land Cruiser 300 — әлемдегі ең сенімді жол талғамайтын көліктердің бірі."
+};
+
+document.getElementById("modelSelect").addEventListener("change", () => {
+  const key = document.getElementById("modelSelect").value;
+  document.getElementById("modelText").innerText =
+    modelInfo[key] || "Модель таңдаңыз.";
+});
+
+
+// --- Toyota туралы рандом факт генераторы ---
+const facts = [
+  "Toyota Prius — әлемдегі алғашқы жаппай гибрид.",
+  "Corolla — тарихта 50 миллионнан астам сатылған.",
+  "Toyota жылына 10 млн-нан астам көлік шығарады.",
+  "Land Cruiser — әлемдегі ең сенімді жол талғамайтын көлік ретінде танылған.",
+  "Toyota логотипі үш сопақшадан тұрады — бірлік символы."
+];
+
+document.getElementById("factBtn").onclick = () => {
+  const random = facts[Math.floor(Math.random() * facts.length)];
+  document.getElementById("factText").innerText = random;
+};
+
+</script>
+
+</body>
+</html>
+
